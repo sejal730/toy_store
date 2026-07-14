@@ -1,0 +1,21 @@
+ToyID,ToyName,Category,Price,AgeGroup,Rating,Image
+1,Teddy Bear,Soft Toys,499,3+,4.8,teddy.jpg
+2,Remote Car,Vehicles,899,5+,4.5,remote car.jpg
+3,Barbie Doll,Dolls,699,4+,4.7,barbie.jpg
+4,Puzzle Game,Educational,399,6+,4.6,puzzle.jpg
+5,Robot Toy,Electronic,1199,7+,4.9,robot.jpg
+6,Building Blocks,Educational,799,3+,4.8,blocks.jpg
+7,Toy Train,Vehicles,999,4+,4.5,train.jpg
+8,Kitchen Set,Pretend Play,899,5+,4.6,kitchen.jpg
+9,Doctor Set,Pretend Play,599,5+,4.4,doctor.jpg
+10,Action Figure,Figures,749,6+,4.7,action figure.jpg
+11,Mini Teddy,Soft Toys,399,3+,4.5,mini teddy.jpg
+12,Racing Car,Vehicles,999,6+,4.8,racing car.jpg
+13,Princess Doll,Dolls,899,5+,4.7,princess.jpg
+14,Number Puzzle,Educational,499,4+,4.6,num puzzle.jpg
+15,Dancing Robot,Electronic,1499,7+,4.9,dancing robot.jpg
+16,Wooden Blocks,Educational,699,3+,4.7,wooden blocks.jpg
+17,Bullet Train,Vehicles,1299,5+,4.8,bullet train.jpg
+18,Home Set,Pretend Play,799,5+,4.6,home set.jpg
+19,Bat Toy,Figures,699,5+,4.5,bat.jpg
+20,Ball Toy,Sports,299,3+,4.4,ball.jpg
